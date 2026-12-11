@@ -10,6 +10,8 @@ COPY ~%MOD_FOLDER%/spells/7XGRUND.spl~ ~override~
   WRITE_LONG 0x50 0xffffffff
   WRITE_LONG 0x54 0xffffffff
 
+COPY ~%MOD_FOLDER%/cre/7XITMDES.cre~ ~override~
+
 EXTEND_TOP ~AR0602.bcs~ ~%MOD_FOLDER%/scripts/MISC/AR0602-grundblood.baf~
 
 OUTER_SET grundblood_first_state = STATE_WHICH_SAYS 3 IN ~%MOD_FOLDER%/tra/%LANGUAGE%/7xkaga.tra~ FROM ~7Xkaga~
